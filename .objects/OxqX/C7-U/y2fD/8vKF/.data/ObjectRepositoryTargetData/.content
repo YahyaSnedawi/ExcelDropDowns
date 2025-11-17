@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="E0MbaR3zy0KBvS4991YMXg" Reference="1evLlB-4Gk2HCmRJ-ipljQ/8vKFM7jdtECVWUJOJWoh7w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="93e4ae08-a276-4ed2-8192-e6a2bf8fb9f2" CvElementArea="636, 499, 100, 38" CvType="InputBox" DesignTimeRectangle="167, 499, 99, 39" FullSelectorArgument="[string.Format(&quot;&lt;uia idx='{0}' name='Rectangle' role='shape' /&gt;&quot;, Selector)]" Guid="6d10db9e-71f7-4aeb-b2e1-cd5a83836b0c" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='XLMAIN' title='Payroll Reconciliation Model_GC_2.0_BTD-IRC_Dummy - Excel' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="62d509bb-7c13-4b27-9e4b-bd8e769809db" CvTextArea="49, 300, 552, 31" CvTextArgument="Payroll Reconciliation Model [BTD's Version]" CvType="Text" DesignTimeRectangle="49, 299, 552, 32" ElementType="InputBox" FullSelectorArgument="&lt;uia name='Rounded Rectangle 21' role='textbox' /&gt;" Guid="aa84d3da-82eb-429d-ae24-a892b22026ec" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9435d5ebde6e1dc72d836bdc3830e164.png" xmlns="">0Xwrrhv--b0Kn5aZQsye_Ug</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsString="False" Name="Selector" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

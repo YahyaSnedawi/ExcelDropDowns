@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Rectangle",
+  "Type": "Element",
+  "Id": "8vKFM7jdtECVWUJOJWoh7w",
+  "Reference": "1evLlB-4Gk2HCmRJ-ipljQ/8vKFM7jdtECVWUJOJWoh7w",
+  "ParentRef": "1evLlB-4Gk2HCmRJ-ipljQ/y2fDCVBcu06Z44ty8Z-Z-w",
+  "Created": "2025-06-07T14:49:19.9694365Z",
+  "Updated": "2025-06-07T14:49:19.9694365Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
